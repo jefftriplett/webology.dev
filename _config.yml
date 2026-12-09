@@ -101,3 +101,6 @@ exclude:
 - README.md
 - requirements.in
 - vendor
+
+include:
+- .well-known
