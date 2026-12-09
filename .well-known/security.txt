@@ -1,0 +1,4 @@
+Contact: mailto:security@webology.dev
+Expires: 2027-12-09T00:00:00Z
+Preferred-Languages: en
+Canonical: https://webology.dev/.well-known/security.txt
